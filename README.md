@@ -2,10 +2,15 @@
 
 A modern, production-ready dental clinic website template built with **Next.js 15**, **TypeScript**, and **Vanilla CSS**. Designed for dental clinics, cosmetic dentistry practices, and healthcare professionals.
 
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-brightsmile--dental--template.vercel.app-blue?style=flat-square&logo=vercel)](https://brightsmile-dental-template.vercel.app/)
 ![Next.js](https://img.shields.io/badge/Next.js-15-black?style=flat-square&logo=next.js)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5-blue?style=flat-square&logo=typescript)
 ![TailwindCSS](https://img.shields.io/badge/TailwindCSS-4-38bdf8?style=flat-square&logo=tailwindcss)
 ![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)
+
+## 🌐 Live Demo
+
+👉 **[https://brightsmile-dental-template.vercel.app/](https://brightsmile-dental-template.vercel.app/)**
 
 ---
 
@@ -163,6 +168,8 @@ npm start
 2. Go to [vercel.com](https://vercel.com) → Import Project
 3. Select your repository
 4. Click **Deploy** — done! ✅
+
+> This template is already live at **[https://brightsmile-dental-template.vercel.app/](https://brightsmile-dental-template.vercel.app/)**
 
 ---
 
